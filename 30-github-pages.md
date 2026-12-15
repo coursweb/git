@@ -48,8 +48,8 @@ Vous devez pour cela faire une configuration auprès du Registrar, chez qui vous
 
 **Option "apex domain":**
 
-- Si le domaine est dépourvu de sous-domaine, comme **cours-web.ch** (un "apex domain"), la procédure est différente. Il faudra créer deux entrées de type A.
-- Renseignez "Cible" et entrez les adresses IP [fournies par GitHub dans leur documentation](https://help.github.com/articles/setting-up-an-apex-domain/), à savoir 192.30.252.153 et 192.30.252.154 (une pour chaque entrée A).
+- Si le domaine est dépourvu de sous-domaine, comme **cours-web.ch** (un "apex domain"), la procédure est différente. Il faudra créer des entrées de type A et AAAA.
+- Renseignez "Cible" et entrez les adresses IP [fournies par GitHub dans leur documentation](https://help.github.com/articles/setting-up-an-apex-domain/).
 - Vous pouvez laisser le champ TTL avec sa valeur par défaut.
 
 ![Ajout de zone A chez Infomaniak](img/github-dns/git-apex-infomaniak.png)
@@ -65,8 +65,6 @@ PS: le réglage d'adresse IP sera différent pour d'autres services web. P.ex. p
 - Sous "Source", choisir la branche à utiliser.
 - Sous "Custom domain", renseigner le domaine, p.ex. portfolio.example.com
 - Enregistrer ("Save") - ça y est, votre site fonctionne!
-
-Note: initialement il était nécessaire de créer une branche nommée "gh-pages", mais ce [n'est plus nécessaire depuis août 2016](https://github.com/blog/2228-simpler-github-pages-publishing), on peut désormais aussi utiliser la branche "main".
 
 ![Saisie du domaine pour GitHub Pages](img/github-dns/github-custom-pages.png)
 
