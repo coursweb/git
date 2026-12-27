@@ -1,6 +1,8 @@
 ---
 layout: page
 title: Commit
+seo_title: "Git commit : écrire un bon message, règles et exemples"
+description: "Comment rédiger un message de commit clair dans Git : 50 caractères au maximum, expliquer le pourquoi, conventions d'écriture et exemples en français."
 permalink: commit.html
 ---
 

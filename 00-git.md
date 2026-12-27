@@ -1,6 +1,8 @@
 ---
 layout: page
 title: Git
+seo_title: "C'est quoi Git ? Définition et utilité, en français"
+description: "Git expliqué simplement : un logiciel libre de gestion de versions, créé en 2005 par Linus Torvalds. À quoi il sert, ses avantages et ses limites."
 permalink: index.html
 ---
 
