@@ -10,6 +10,15 @@ permalink: commit.html
 
 ![Ce designer vient de commiter un changement de couleur](img/abstract/commit-changes.jpg)
 
+### La commande git commit -m
+
+```
+git add .
+git commit -m "Ajoute la page de contact"
+```
+
+`git add .` prépare les modifications du dossier courant, puis `git commit -m` les enregistre avec un message.
+
 ### Ecriture de messages de Commit
 
 "En règle générale, les messages doivent débuter par une ligne unique d’au plus 50 caractères décrivant concisément la modification, suivie d’une ligne vide, suivie d’une explication plus détaillée. Le projet Git exige que l’explication détaillée inclue la motivation de la modification en contrastant le nouveau comportement par rapport à l’ancien — c’est une bonne règle de rédaction."
