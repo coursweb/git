@@ -32,7 +32,7 @@ Dans Github Desktop, le menu "Branch" propose différentes fonctions permettant 
 
 `stash`: cette fonction permet de "mettre dans une cachette" les modifications qui n'ont pas été commitées. On la trouve dans le menu *Branch > Stash All Changes*.
 
-**Create Branch from Commit** : permet de créer une nouvelle branche à parir d'un ancien commit, dans l'historique du projet.
+**Create Branch from Commit** : permet de créer une nouvelle branche à partir d'un ancien commit, dans l'historique du projet.
 
 ## Merge
 
